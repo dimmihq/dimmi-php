@@ -44,6 +44,7 @@ namespace Dimmi\Generated;
  * @property-read Resources\EmailAddresses $emailAddresses
  * @property-read Resources\EmailChanges $emailChanges
  * @property-read Resources\EmailDomains $emailDomains
+ * @property-read Resources\EmailSending $emailSending
  * @property-read Resources\EmailSignatures $emailSignatures
  * @property-read Resources\EmailSuppressions $emailSuppressions
  * @property-read Resources\EmailVerifications $emailVerifications
@@ -162,6 +163,7 @@ abstract class Api
         'emailAddresses' => Resources\EmailAddresses::class,
         'emailChanges' => Resources\EmailChanges::class,
         'emailDomains' => Resources\EmailDomains::class,
+        'emailSending' => Resources\EmailSending::class,
         'emailSignatures' => Resources\EmailSignatures::class,
         'emailSuppressions' => Resources\EmailSuppressions::class,
         'emailVerifications' => Resources\EmailVerifications::class,

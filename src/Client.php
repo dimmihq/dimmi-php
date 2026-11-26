@@ -30,7 +30,7 @@ final class Client extends Api
 {
     use HasResources;
 
-    public const VERSION = '0.1.0';
+    public const VERSION = '0.2.0';
 
     /** dimmi cloud. Self-hosted installs pass their own address. */
     public const DEFAULT_BASE_URL = 'https://trydimmi.com';
