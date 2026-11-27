@@ -14,6 +14,7 @@ use Dimmi\Resource;
  *
  * @property-read Resources\ConversationsAi $ai
  * @property-read Resources\ConversationsAiAttributes $aiAttributes
+ * @property-read Resources\ConversationsAttributes $attributes
  * @property-read Resources\ConversationsContext $context
  * @property-read Resources\ConversationsFacebook $facebook
  * @property-read Resources\ConversationsFeedbackPosts $feedbackPosts
@@ -43,6 +44,7 @@ final class Conversations extends Resource
     protected const RESOURCES = [
         'ai' => Resources\ConversationsAi::class,
         'aiAttributes' => Resources\ConversationsAiAttributes::class,
+        'attributes' => Resources\ConversationsAttributes::class,
         'context' => Resources\ConversationsContext::class,
         'facebook' => Resources\ConversationsFacebook::class,
         'feedbackPosts' => Resources\ConversationsFeedbackPosts::class,

@@ -31,7 +31,7 @@ final class Members extends Resource
      *
      * Needs: members:read
      *
-     * @param array<string, mixed> $query filter[status], filter[role], filter[team], filter[two_factor], sort, include, limit, cursor, q, format
+     * @param array<string, mixed> $query filter[status], filter[role], filter[team], filter[two_factor], filter[awaiting_enable], sort, include, limit, cursor, q, format
      * @param array{idempotencyKey?: string, headers?: array<string, string>, timeout?: float} $options
      * @return array<string, mixed>|string|null CollectionWorkspaceMember
      * @throws \Dimmi\DimmiException

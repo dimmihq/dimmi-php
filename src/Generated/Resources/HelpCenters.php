@@ -18,10 +18,15 @@ use Dimmi\Resource;
  * @property-read Resources\HelpCentersChangelogEntries $changelogEntries
  * @property-read Resources\HelpCentersChangelogLabels $changelogLabels
  * @property-read Resources\HelpCentersChangelogSubscribers $changelogSubscribers
+ * @property-read Resources\HelpCentersCollectionTranslations $collectionTranslations
  * @property-read Resources\HelpCentersCollections $collections
  * @property-read Resources\HelpCentersDomain $domain
  * @property-read Resources\HelpCentersFeedbackBoards $feedbackBoards
  * @property-read Resources\HelpCentersFeedbackPosts $feedbackPosts
+ * @property-read Resources\HelpCentersLiveTheme $liveTheme
+ * @property-read Resources\HelpCentersThemePreview $themePreview
+ * @property-read Resources\HelpCentersThemes $themes
+ * @property-read Resources\HelpCentersTranslationStates $translationStates
  */
 final class HelpCenters extends Resource
 {
@@ -32,10 +37,15 @@ final class HelpCenters extends Resource
         'changelogEntries' => Resources\HelpCentersChangelogEntries::class,
         'changelogLabels' => Resources\HelpCentersChangelogLabels::class,
         'changelogSubscribers' => Resources\HelpCentersChangelogSubscribers::class,
+        'collectionTranslations' => Resources\HelpCentersCollectionTranslations::class,
         'collections' => Resources\HelpCentersCollections::class,
         'domain' => Resources\HelpCentersDomain::class,
         'feedbackBoards' => Resources\HelpCentersFeedbackBoards::class,
         'feedbackPosts' => Resources\HelpCentersFeedbackPosts::class,
+        'liveTheme' => Resources\HelpCentersLiveTheme::class,
+        'themePreview' => Resources\HelpCentersThemePreview::class,
+        'themes' => Resources\HelpCentersThemes::class,
+        'translationStates' => Resources\HelpCentersTranslationStates::class,
     ];
 
     /**

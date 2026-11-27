@@ -13,11 +13,13 @@ use Dimmi\Resource;
  * The collections resource.
  *
  * @property-read Resources\CollectionsAudience $audience
+ * @property-read Resources\CollectionsTranslations $translations
  */
 final class Collections extends Resource
 {
     protected const RESOURCES = [
         'audience' => Resources\CollectionsAudience::class,
+        'translations' => Resources\CollectionsTranslations::class,
     ];
 
     /**

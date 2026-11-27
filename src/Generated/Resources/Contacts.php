@@ -12,6 +12,7 @@ use Dimmi\Resource;
 /**
  * The contacts resource.
  *
+ * @property-read Resources\ContactsCompanies $companies
  * @property-read Resources\ContactsConversations $conversations
  * @property-read Resources\ContactsDuplicates $duplicates
  * @property-read Resources\ContactsEventSummaries $eventSummaries
@@ -25,6 +26,7 @@ use Dimmi\Resource;
 final class Contacts extends Resource
 {
     protected const RESOURCES = [
+        'companies' => Resources\ContactsCompanies::class,
         'conversations' => Resources\ContactsConversations::class,
         'duplicates' => Resources\ContactsDuplicates::class,
         'eventSummaries' => Resources\ContactsEventSummaries::class,

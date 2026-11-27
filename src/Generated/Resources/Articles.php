@@ -16,6 +16,7 @@ use Dimmi\Resource;
  * @property-read Resources\ArticlesFeedback $feedback
  * @property-read Resources\ArticlesPublications $publications
  * @property-read Resources\ArticlesRestorations $restorations
+ * @property-read Resources\ArticlesTranslations $translations
  * @property-read Resources\ArticlesVersions $versions
  */
 final class Articles extends Resource
@@ -25,6 +26,7 @@ final class Articles extends Resource
         'feedback' => Resources\ArticlesFeedback::class,
         'publications' => Resources\ArticlesPublications::class,
         'restorations' => Resources\ArticlesRestorations::class,
+        'translations' => Resources\ArticlesTranslations::class,
         'versions' => Resources\ArticlesVersions::class,
     ];
 

@@ -33,6 +33,7 @@ namespace Dimmi\Generated;
  * @property-read Resources\ContactLists $contactLists
  * @property-read Resources\ContactNotes $contactNotes
  * @property-read Resources\Contacts $contacts
+ * @property-read Resources\ConversationAttributes $conversationAttributes
  * @property-read Resources\ConversationBulkChanges $conversationBulkChanges
  * @property-read Resources\ConversationCounts $conversationCounts
  * @property-read Resources\ConversationRatingSettings $conversationRatingSettings
@@ -54,6 +55,7 @@ namespace Dimmi\Generated;
  * @property-read Resources\FeedbackComments $feedbackComments
  * @property-read Resources\FeedbackPosts $feedbackPosts
  * @property-read Resources\FeedbackStatuses $feedbackStatuses
+ * @property-read Resources\HelpCenterLanguages $helpCenterLanguages
  * @property-read Resources\HelpCenters $helpCenters
  * @property-read Resources\HelpImages $helpImages
  * @property-read Resources\IdentitySecrets $identitySecrets
@@ -70,6 +72,7 @@ namespace Dimmi\Generated;
  * @property-read Resources\Me $me
  * @property-read Resources\MemberImports $memberImports
  * @property-read Resources\Members $members
+ * @property-read Resources\Migrations $migrations
  * @property-read Resources\NotificationDeliveries $notificationDeliveries
  * @property-read Resources\NotificationDestinations $notificationDestinations
  * @property-read Resources\NotificationFocus $notificationFocus
@@ -152,6 +155,7 @@ abstract class Api
         'contactLists' => Resources\ContactLists::class,
         'contactNotes' => Resources\ContactNotes::class,
         'contacts' => Resources\Contacts::class,
+        'conversationAttributes' => Resources\ConversationAttributes::class,
         'conversationBulkChanges' => Resources\ConversationBulkChanges::class,
         'conversationCounts' => Resources\ConversationCounts::class,
         'conversationRatingSettings' => Resources\ConversationRatingSettings::class,
@@ -173,6 +177,7 @@ abstract class Api
         'feedbackComments' => Resources\FeedbackComments::class,
         'feedbackPosts' => Resources\FeedbackPosts::class,
         'feedbackStatuses' => Resources\FeedbackStatuses::class,
+        'helpCenterLanguages' => Resources\HelpCenterLanguages::class,
         'helpCenters' => Resources\HelpCenters::class,
         'helpImages' => Resources\HelpImages::class,
         'identitySecrets' => Resources\IdentitySecrets::class,
@@ -189,6 +194,7 @@ abstract class Api
         'me' => Resources\Me::class,
         'memberImports' => Resources\MemberImports::class,
         'members' => Resources\Members::class,
+        'migrations' => Resources\Migrations::class,
         'notificationDeliveries' => Resources\NotificationDeliveries::class,
         'notificationDestinations' => Resources\NotificationDestinations::class,
         'notificationFocus' => Resources\NotificationFocus::class,
