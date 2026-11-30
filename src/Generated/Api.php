@@ -19,6 +19,7 @@ namespace Dimmi\Generated;
  * @property-read Resources\Audiences $audiences
  * @property-read Resources\AuditLogs $auditLogs
  * @property-read Resources\Auth $auth
+ * @property-read Resources\Billing $billing
  * @property-read Resources\BroadcastPreferences $broadcastPreferences
  * @property-read Resources\BroadcastTopics $broadcastTopics
  * @property-read Resources\Broadcasts $broadcasts
@@ -141,6 +142,7 @@ abstract class Api
         'audiences' => Resources\Audiences::class,
         'auditLogs' => Resources\AuditLogs::class,
         'auth' => Resources\Auth::class,
+        'billing' => Resources\Billing::class,
         'broadcastPreferences' => Resources\BroadcastPreferences::class,
         'broadcastTopics' => Resources\BroadcastTopics::class,
         'broadcasts' => Resources\Broadcasts::class,
