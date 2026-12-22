@@ -6,13 +6,20 @@ declare(strict_types=1);
 
 namespace Dimmi\Generated\Resources;
 
+use Dimmi\Generated\Resources;
 use Dimmi\Resource;
 
 /**
  * The channels.slack resource.
+ *
+ * @property-read Resources\ChannelsSlackDiscussionRooms $discussionRooms
  */
 final class ChannelsSlack extends Resource
 {
+    protected const RESOURCES = [
+        'discussionRooms' => Resources\ChannelsSlackDiscussionRooms::class,
+    ];
+
     /**
      * POST /channels/slack
      *

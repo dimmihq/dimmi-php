@@ -15,6 +15,7 @@ use Dimmi\Resource;
  * @property-read Resources\IntegrationsInstallations $installations
  * @property-read Resources\IntegrationsKeyInstallations $keyInstallations
  * @property-read Resources\IntegrationsMemberGrants $memberGrants
+ * @property-read Resources\IntegrationsPending $pending
  * @property-read Resources\IntegrationsSlackChannels $slackChannels
  */
 final class Integrations extends Resource
@@ -23,6 +24,7 @@ final class Integrations extends Resource
         'installations' => Resources\IntegrationsInstallations::class,
         'keyInstallations' => Resources\IntegrationsKeyInstallations::class,
         'memberGrants' => Resources\IntegrationsMemberGrants::class,
+        'pending' => Resources\IntegrationsPending::class,
         'slackChannels' => Resources\IntegrationsSlackChannels::class,
     ];
 

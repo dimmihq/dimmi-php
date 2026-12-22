@@ -30,6 +30,7 @@ use Dimmi\Resource;
  * @property-read Resources\ConversationsReplies $replies
  * @property-read Resources\ConversationsRestore $restore
  * @property-read Resources\ConversationsSlaClocks $slaClocks
+ * @property-read Resources\ConversationsSlackDiscussions $slackDiscussions
  * @property-read Resources\ConversationsTags $tags
  * @property-read Resources\ConversationsTicket $ticket
  * @property-read Resources\ConversationsTicketSuggestions $ticketSuggestions
@@ -60,6 +61,7 @@ final class Conversations extends Resource
         'replies' => Resources\ConversationsReplies::class,
         'restore' => Resources\ConversationsRestore::class,
         'slaClocks' => Resources\ConversationsSlaClocks::class,
+        'slackDiscussions' => Resources\ConversationsSlackDiscussions::class,
         'tags' => Resources\ConversationsTags::class,
         'ticket' => Resources\ConversationsTicket::class,
         'ticketSuggestions' => Resources\ConversationsTicketSuggestions::class,

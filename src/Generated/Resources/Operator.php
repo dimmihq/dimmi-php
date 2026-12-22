@@ -19,6 +19,7 @@ use Dimmi\Resource;
  * @property-read Resources\OperatorRoutines $routines
  * @property-read Resources\OperatorSettings $settings
  * @property-read Resources\OperatorSkills $skills
+ * @property-read Resources\OperatorSlackChannel $slackChannel
  * @property-read Resources\OperatorSuggestions $suggestions
  * @property-read Resources\OperatorThreads $threads
  * @property-read Resources\OperatorUsage $usage
@@ -33,6 +34,7 @@ final class Operator extends Resource
         'routines' => Resources\OperatorRoutines::class,
         'settings' => Resources\OperatorSettings::class,
         'skills' => Resources\OperatorSkills::class,
+        'slackChannel' => Resources\OperatorSlackChannel::class,
         'suggestions' => Resources\OperatorSuggestions::class,
         'threads' => Resources\OperatorThreads::class,
         'usage' => Resources\OperatorUsage::class,
