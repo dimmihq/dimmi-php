@@ -24,6 +24,7 @@ use Dimmi\Resource;
  * @property-read Resources\HelpCentersFeedbackBoards $feedbackBoards
  * @property-read Resources\HelpCentersFeedbackPosts $feedbackPosts
  * @property-read Resources\HelpCentersLiveTheme $liveTheme
+ * @property-read Resources\HelpCentersSubfolder $subfolder
  * @property-read Resources\HelpCentersThemePreview $themePreview
  * @property-read Resources\HelpCentersThemes $themes
  * @property-read Resources\HelpCentersTranslationStates $translationStates
@@ -43,6 +44,7 @@ final class HelpCenters extends Resource
         'feedbackBoards' => Resources\HelpCentersFeedbackBoards::class,
         'feedbackPosts' => Resources\HelpCentersFeedbackPosts::class,
         'liveTheme' => Resources\HelpCentersLiveTheme::class,
+        'subfolder' => Resources\HelpCentersSubfolder::class,
         'themePreview' => Resources\HelpCentersThemePreview::class,
         'themes' => Resources\HelpCentersThemes::class,
         'translationStates' => Resources\HelpCentersTranslationStates::class,

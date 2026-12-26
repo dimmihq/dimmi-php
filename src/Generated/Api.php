@@ -10,6 +10,9 @@ namespace Dimmi\Generated;
  * The top-level resources of the dimmi API.
  *
  * @property-read Resources\Ai $ai
+ * @property-read Resources\AppSignIns $appSignIns
+ * @property-read Resources\ArticleCaptures $articleCaptures
+ * @property-read Resources\ArticleVideos $articleVideos
  * @property-read Resources\Articles $articles
  * @property-read Resources\AttributeDefinitions $attributeDefinitions
  * @property-read Resources\AttributeProblems $attributeProblems
@@ -23,6 +26,7 @@ namespace Dimmi\Generated;
  * @property-read Resources\BroadcastPreferences $broadcastPreferences
  * @property-read Resources\BroadcastTopics $broadcastTopics
  * @property-read Resources\Broadcasts $broadcasts
+ * @property-read Resources\Calls $calls
  * @property-read Resources\ChangelogEntries $changelogEntries
  * @property-read Resources\ChangelogLabels $changelogLabels
  * @property-read Resources\ChangelogSubscribers $changelogSubscribers
@@ -88,6 +92,7 @@ namespace Dimmi\Generated;
  * @property-read Resources\PasswordResets $passwordResets
  * @property-read Resources\Permissions $permissions
  * @property-read Resources\Procedures $procedures
+ * @property-read Resources\ProductConnections $productConnections
  * @property-read Resources\PushConfig $pushConfig
  * @property-read Resources\PushSubscriptions $pushSubscriptions
  * @property-read Resources\RedactionRules $redactionRules
@@ -121,6 +126,8 @@ namespace Dimmi\Generated;
  * @property-read Resources\TwoFactorResets $twoFactorResets
  * @property-read Resources\User $user
  * @property-read Resources\Users $users
+ * @property-read Resources\VideoPreferences $videoPreferences
+ * @property-read Resources\VideoSettings $videoSettings
  * @property-read Resources\WebhookDeliveries $webhookDeliveries
  * @property-read Resources\WebhookEndpoints $webhookEndpoints
  * @property-read Resources\WebhookEventTypes $webhookEventTypes
@@ -133,6 +140,9 @@ abstract class Api
 {
     protected const RESOURCES = [
         'ai' => Resources\Ai::class,
+        'appSignIns' => Resources\AppSignIns::class,
+        'articleCaptures' => Resources\ArticleCaptures::class,
+        'articleVideos' => Resources\ArticleVideos::class,
         'articles' => Resources\Articles::class,
         'attributeDefinitions' => Resources\AttributeDefinitions::class,
         'attributeProblems' => Resources\AttributeProblems::class,
@@ -146,6 +156,7 @@ abstract class Api
         'broadcastPreferences' => Resources\BroadcastPreferences::class,
         'broadcastTopics' => Resources\BroadcastTopics::class,
         'broadcasts' => Resources\Broadcasts::class,
+        'calls' => Resources\Calls::class,
         'changelogEntries' => Resources\ChangelogEntries::class,
         'changelogLabels' => Resources\ChangelogLabels::class,
         'changelogSubscribers' => Resources\ChangelogSubscribers::class,
@@ -211,6 +222,7 @@ abstract class Api
         'passwordResets' => Resources\PasswordResets::class,
         'permissions' => Resources\Permissions::class,
         'procedures' => Resources\Procedures::class,
+        'productConnections' => Resources\ProductConnections::class,
         'pushConfig' => Resources\PushConfig::class,
         'pushSubscriptions' => Resources\PushSubscriptions::class,
         'redactionRules' => Resources\RedactionRules::class,
@@ -244,6 +256,8 @@ abstract class Api
         'twoFactorResets' => Resources\TwoFactorResets::class,
         'user' => Resources\User::class,
         'users' => Resources\Users::class,
+        'videoPreferences' => Resources\VideoPreferences::class,
+        'videoSettings' => Resources\VideoSettings::class,
         'webhookDeliveries' => Resources\WebhookDeliveries::class,
         'webhookEndpoints' => Resources\WebhookEndpoints::class,
         'webhookEventTypes' => Resources\WebhookEventTypes::class,

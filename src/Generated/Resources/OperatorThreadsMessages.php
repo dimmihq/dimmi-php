@@ -6,13 +6,20 @@ declare(strict_types=1);
 
 namespace Dimmi\Generated\Resources;
 
+use Dimmi\Generated\Resources;
 use Dimmi\Resource;
 
 /**
  * The operator.threads.messages resource.
+ *
+ * @property-read Resources\OperatorThreadsMessagesReports $reports
  */
 final class OperatorThreadsMessages extends Resource
 {
+    protected const RESOURCES = [
+        'reports' => Resources\OperatorThreadsMessagesReports::class,
+    ];
+
     /**
      * POST /operator/threads/{thread}/messages
      *
