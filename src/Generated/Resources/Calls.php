@@ -14,11 +14,13 @@ use Dimmi\Resource;
  *
  * @property-read Resources\CallsAnswers $answers
  * @property-read Resources\CallsDeclines $declines
+ * @property-read Resources\CallsWaiting $waiting
  */
 final class Calls extends Resource
 {
     protected const RESOURCES = [
         'answers' => Resources\CallsAnswers::class,
         'declines' => Resources\CallsDeclines::class,
+        'waiting' => Resources\CallsWaiting::class,
     ];
 }

@@ -145,6 +145,7 @@ final class Operations
         'broadcasts.update' => ['method' => 'PATCH', 'path' => '/broadcasts/{broadcast}', 'params' => ['broadcast'], 'query' => [], 'body' => 'BroadcastBody', 'bodyRequired' => true, 'response' => 'ResourceBroadcast'],
         'calls.answers.store' => ['method' => 'POST', 'path' => '/calls/{call}/answers', 'params' => ['call'], 'query' => [], 'body' => NULL, 'bodyRequired' => false, 'response' => 'ResourceVoiceCall'],
         'calls.declines.store' => ['method' => 'POST', 'path' => '/calls/{call}/declines', 'params' => ['call'], 'query' => [], 'body' => NULL, 'bodyRequired' => false, 'response' => NULL],
+        'calls.waiting.index' => ['method' => 'GET', 'path' => '/calls/waiting', 'params' => [], 'query' => [], 'body' => NULL, 'bodyRequired' => false, 'response' => 'CollectionWaitingCall'],
         'changelog-entries.destroy' => ['method' => 'DELETE', 'path' => '/changelog-entries/{entry}', 'params' => ['entry'], 'query' => [], 'body' => NULL, 'bodyRequired' => false, 'response' => NULL],
         'changelog-entries.publications.destroy' => ['method' => 'DELETE', 'path' => '/changelog-entries/{entry}/publications', 'params' => ['entry'], 'query' => [], 'body' => NULL, 'bodyRequired' => false, 'response' => 'ResourceChangelogEntry'],
         'changelog-entries.publications.store' => ['method' => 'POST', 'path' => '/changelog-entries/{entry}/publications', 'params' => ['entry'], 'query' => [], 'body' => 'PublishChangelogEntryRequestBody', 'bodyRequired' => true, 'response' => 'ResourceChangelogEntry'],
